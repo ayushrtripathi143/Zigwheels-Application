@@ -1,0 +1,291 @@
+16:46:26.412 [main] INFO  - Setting the driver
+16:46:36.047 [main] INFO  - Clicked Login button
+16:46:37.089 [main] INFO  - Clicked Google Account
+16:46:38.649 [main] INFO  - Entered random email
+16:46:42.617 [main] INFO  - Error message printed
+16:46:45.008 [main] INFO  - Setting the driver
+16:46:54.292 [main] INFO  - Hover on New Bikes
+16:46:54.673 [main] INFO  - Clicked upcomming bikes
+16:46:57.806 [main] INFO  - Selected manufacturer name
+16:47:01.282 [main] INFO  - Setting the driver
+16:47:07.574 [main] INFO  - Hover on New Cars
+16:47:13.342 [main] INFO  - Clicked upcomming cars
+16:47:13.795 [main] INFO  - Selected manufacturer name
+16:51:34.652 [main] INFO  - Setting the driver
+16:51:41.465 [main] INFO  - Clicked Login button
+16:52:02.367 [main] INFO  - Clicked Google Account
+16:52:03.816 [main] INFO  - Entered random email
+16:52:07.458 [main] INFO  - Error message printed
+16:52:10.059 [main] INFO  - Setting the driver
+16:52:14.482 [main] INFO  - Hover on New Bikes
+16:52:27.580 [main] INFO  - Clicked upcomming bikes
+16:52:30.675 [main] INFO  - Selected manufacturer name
+16:52:34.475 [main] INFO  - Setting the driver
+16:52:40.028 [main] INFO  - Hover on New Cars
+16:52:41.431 [main] INFO  - Setting the driver
+16:52:59.219 [main] INFO  - Setting the driver
+16:53:13.556 [main] INFO  - Hover on New Bikes
+16:53:13.902 [main] INFO  - Clicked upcomming bikes
+16:53:16.838 [main] INFO  - Selected manufacturer name
+16:54:04.869 [main] INFO  - Setting the driver
+16:54:18.996 [main] INFO  - Hover on New Bikes
+16:54:19.335 [main] INFO  - Clicked upcomming bikes
+16:54:22.132 [main] INFO  - Selected manufacturer name
+16:54:26.047 [main] INFO  - Clicked view more option
+16:54:26.386 [main] INFO  - Printed upcomming bike details
+16:55:05.544 [main] INFO  - Setting the driver
+16:55:19.573 [main] INFO  - Hover on New Bikes
+16:55:20.334 [main] INFO  - Clicked upcomming bikes
+16:55:22.968 [main] INFO  - Selected manufacturer name
+16:56:14.694 [main] INFO  - Setting the driver
+16:56:27.214 [main] INFO  - Hover on New Bikes
+16:56:28.024 [main] INFO  - Clicked upcomming bikes
+16:56:29.751 [main] INFO  - Selected manufacturer name
+16:56:33.490 [main] INFO  - Clicked view more option
+16:56:33.751 [main] INFO  - Printed upcomming bike details
+16:57:43.181 [main] INFO  - Setting the driver
+16:57:54.613 [main] INFO  - Hover on New Bikes
+16:57:55.065 [main] INFO  - Clicked upcomming bikes
+16:57:56.699 [main] INFO  - Selected manufacturer name
+16:58:45.772 [main] INFO  - Setting the driver
+16:58:55.452 [main] INFO  - Hover on New Bikes
+16:58:56.440 [main] INFO  - Clicked upcomming bikes
+16:58:57.800 [main] INFO  - Selected manufacturer name
+16:59:45.550 [main] INFO  - Setting the driver
+16:59:55.715 [main] INFO  - Hover on New Bikes
+16:59:56.753 [main] INFO  - Clicked upcomming bikes
+16:59:59.838 [main] INFO  - Selected manufacturer name
+17:39:41.634 [main] INFO  - Setting the driver
+17:39:50.367 [main] INFO  - Clicked Login button
+17:39:51.515 [main] INFO  - Clicked Google Account
+17:39:52.861 [main] INFO  - Entered random email
+17:39:56.826 [main] INFO  - Error message printed
+17:39:59.512 [main] INFO  - Setting the driver
+17:40:06.938 [main] INFO  - Hover on New Bikes
+17:40:07.994 [main] INFO  - Clicked upcomming bikes
+17:40:12.656 [main] INFO  - Selected manufacturer name
+17:40:15.456 [main] INFO  - Clicked view more option
+17:40:15.904 [main] INFO  - Printed upcomming bike details
+17:40:26.890 [main] INFO  - Setting the driver
+17:40:34.578 [main] INFO  - Hover on New Cars
+17:40:38.242 [main] INFO  - Clicked upcomming cars
+17:40:39.697 [main] INFO  - Selected manufacturer name
+17:40:41.889 [main] INFO  - Clicked view more option
+17:40:42.776 [main] INFO  - Printed upcomming car details
+17:40:50.556 [main] INFO  - Setting the driver
+17:40:58.181 [main] INFO  - Hover on Used Cars
+17:41:01.885 [main] INFO  - Clicked Chennai
+17:41:09.059 [main] INFO  - Scrolled to popular model
+17:41:09.124 [main] INFO  - Printed popular car model names
+17:41:09.405 [main] INFO  - Printed all popular car model details
+17:41:09.412 [main] INFO  - Written popular car model names in excel sheet
+17:41:09.869 [main] INFO  - Written all popular car model details in excel sheet
+17:42:48.832 [main] INFO  - Setting the driver
+17:42:58.076 [main] INFO  - Hover More
+17:43:02.165 [main] INFO  - Clicked Health Insurance
+17:43:22.199 [main] INFO  - Written Health Insurance brand name in excel sheet
+17:43:22.207 [main] INFO  - Written Health Insurance plan in excel sheet
+17:44:45.042 [main] INFO  - Setting the driver
+17:44:54.616 [main] INFO  - Hover on Used Cars
+17:44:58.053 [main] INFO  - Clicked Chennai
+17:45:03.826 [main] INFO  - Scrolled to popular model
+17:45:03.890 [main] INFO  - Printed popular car model names
+17:45:04.303 [main] INFO  - Printed all popular car model details
+17:45:04.324 [main] INFO  - Written popular car model names in excel sheet
+17:45:07.155 [main] INFO  - Written all popular car model details in excel sheet
+17:48:15.617 [main] INFO  - Setting the driver
+17:48:25.647 [main] INFO  - Hover on Used Cars
+17:48:29.124 [main] INFO  - Clicked Chennai
+17:48:34.607 [main] INFO  - Scrolled to popular model
+17:48:34.713 [main] INFO  - Printed popular car model names
+17:48:35.213 [main] INFO  - Printed all popular car model details
+17:48:35.244 [main] INFO  - Written popular car model names in excel sheet
+17:48:37.850 [main] INFO  - Written all popular car model details in excel sheet
+17:50:36.200 [main] INFO  - Setting the driver
+17:50:43.459 [main] INFO  - Hover on Used Cars
+17:50:43.551 [main] INFO  - Written popular car model names in excel sheet
+17:50:46.363 [main] INFO  - Written all popular car model details in excel sheet
+17:51:15.958 [main] INFO  - Setting the driver
+17:51:24.879 [main] INFO  - Hover on Used Cars
+17:51:28.401 [main] INFO  - Clicked Chennai
+17:51:34.003 [main] INFO  - Scrolled to popular model
+17:51:34.073 [main] INFO  - Printed popular car model names
+17:51:34.543 [main] INFO  - Printed all popular car model details
+17:51:34.570 [main] INFO  - Written popular car model names in excel sheet
+17:51:38.176 [main] INFO  - Written all popular car model details in excel sheet
+15:10:35.520 [main] INFO  - Setting the driver
+15:10:55.682 [main] INFO  - Hover on New Bikes
+15:11:11.513 [main] INFO  - Clicked upcomming bikes
+15:11:15.284 [main] INFO  - Selected manufacturer name
+15:11:16.884 [main] INFO  - Clicked view more option
+15:11:17.461 [main] INFO  - Printed upcomming bike details
+15:11:26.206 [main] INFO  - Setting the driver
+15:11:32.396 [main] INFO  - Hover on New Cars
+15:11:35.144 [main] INFO  - Clicked upcomming cars
+15:11:36.645 [main] INFO  - Selected manufacturer name
+15:12:01.261 [main] INFO  - Clicked view more option
+15:12:01.503 [main] INFO  - Printed upcomming car details
+15:12:08.361 [main] INFO  - Setting the driver
+15:12:19.324 [main] INFO  - Hover on Used Cars
+15:12:23.703 [main] INFO  - Clicked Chennai
+15:12:48.700 [main] INFO  - Scrolled to popular model
+15:12:48.764 [main] INFO  - Printed popular car model names
+15:12:48.995 [main] INFO  - Printed all popular car model details
+15:12:49.000 [main] INFO  - Written popular car model names in excel sheet
+15:12:49.299 [main] INFO  - Written all popular car model details in excel sheet
+15:14:47.546 [main] INFO  - Setting the driver
+15:14:54.681 [main] INFO  - Hover More
+15:14:58.070 [main] INFO  - Clicked Health Insurance
+15:15:22.737 [main] INFO  - Filled Health Insurance basic details
+15:15:31.423 [main] INFO  - Printed Health Insurance brand names
+15:15:53.842 [main] INFO  - Printed Health Insurance plan
+15:15:53.979 [main] INFO  - Written Health Insurance brand name in excel sheet
+15:16:09.657 [main] INFO  - Written Health Insurance plan in excel sheet
+11:02:35.133 [main] INFO  - Setting the driver
+11:02:42.660 [main] INFO  - Clicked Login button
+11:02:43.525 [main] INFO  - Clicked Google Account
+11:02:44.089 [main] INFO  - Entered random email
+11:02:47.319 [main] INFO  - Error message printed
+11:02:48.205 [main] INFO  - Hover on New Bikes
+11:02:48.942 [main] INFO  - Clicked upcomming bikes
+11:02:50.201 [main] INFO  - Selected manufacturer name
+11:02:51.934 [main] INFO  - Clicked view more option
+11:02:53.155 [main] INFO  - Printed upcomming bike details
+11:03:00.599 [main] INFO  - Hover on New Cars
+11:03:03.888 [main] INFO  - Clicked upcomming cars
+11:03:05.478 [main] INFO  - Selected manufacturer name
+11:03:07.194 [main] INFO  - Clicked view more option
+11:03:08.716 [main] INFO  - Printed upcomming car details
+11:03:13.272 [main] INFO  - Hover on Used Cars
+11:03:16.812 [main] INFO  - Clicked Chennai
+11:03:21.389 [main] INFO  - Scrolled to popular model
+11:03:21.462 [main] INFO  - Printed popular car model names
+11:03:21.686 [main] INFO  - Printed all popular car model details
+11:07:02.428 [main] INFO  - Hover More
+11:07:38.704 [main] INFO  - Setting the driver
+11:07:47.565 [main] INFO  - Clicked Login button
+11:07:47.899 [main] INFO  - Clicked Google Account
+11:07:48.680 [main] INFO  - Entered random email
+11:07:49.940 [main] INFO  - Setting the driver
+11:07:55.891 [main] INFO  - Hover on New Bikes
+11:07:56.567 [main] INFO  - Clicked upcomming bikes
+11:07:58.013 [main] INFO  - Selected manufacturer name
+11:08:01.724 [main] INFO  - Clicked view more option
+11:08:02.962 [main] INFO  - Printed upcomming bike details
+11:08:12.110 [main] INFO  - Setting the driver
+11:08:17.723 [main] INFO  - Hover on New Cars
+11:08:20.724 [main] INFO  - Clicked upcomming cars
+11:08:24.418 [main] INFO  - Selected manufacturer name
+11:08:25.973 [main] INFO  - Clicked view more option
+11:08:26.974 [main] INFO  - Printed upcomming car details
+11:08:33.431 [main] INFO  - Setting the driver
+11:08:39.473 [main] INFO  - Hover on Used Cars
+11:08:45.860 [main] INFO  - Clicked Chennai
+11:08:53.184 [main] INFO  - Scrolled to popular model
+11:08:53.247 [main] INFO  - Printed popular car model names
+11:08:53.584 [main] INFO  - Printed all popular car model details
+11:08:53.594 [main] INFO  - Written popular car model names in excel sheet
+11:08:53.921 [main] INFO  - Written all popular car model details in excel sheet
+11:11:49.501 [main] INFO  - Setting the driver
+11:11:56.054 [main] INFO  - Hover More
+11:11:59.129 [main] INFO  - Clicked Health Insurance
+11:12:19.644 [main] INFO  - Written Health Insurance brand name in excel sheet
+11:12:19.653 [main] INFO  - Written Health Insurance plan in excel sheet
+11:13:54.462 [main] INFO  - Setting the driver
+11:14:01.425 [main] INFO  - Clicked Login button
+11:14:02.791 [main] INFO  - Clicked Google Account
+11:14:03.942 [main] INFO  - Entered random email
+11:14:07.089 [main] INFO  - Error message printed
+11:14:08.700 [main] INFO  - Hover on New Bikes
+11:14:08.979 [main] INFO  - Clicked upcomming bikes
+11:14:10.141 [main] INFO  - Selected manufacturer name
+11:14:12.377 [main] INFO  - Clicked view more option
+11:14:13.336 [main] INFO  - Printed upcomming bike details
+11:14:21.395 [main] INFO  - Hover on New Cars
+11:14:25.105 [main] INFO  - Clicked upcomming cars
+11:14:26.504 [main] INFO  - Selected manufacturer name
+11:14:27.979 [main] INFO  - Clicked view more option
+11:14:29.192 [main] INFO  - Printed upcomming car details
+11:14:34.386 [main] INFO  - Hover on Used Cars
+11:14:37.907 [main] INFO  - Clicked Chennai
+11:14:42.967 [main] INFO  - Scrolled to popular model
+11:14:43.031 [main] INFO  - Printed popular car model names
+11:14:43.564 [main] INFO  - Printed all popular car model details
+11:43:58.118 [main] INFO  - Setting the driver
+11:44:03.432 [main] INFO  - Clicked Login button
+11:44:03.649 [main] INFO  - Clicked Google Account
+11:44:04.418 [main] INFO  - Entered random email
+11:44:13.434 [main] INFO  - Setting the driver
+11:44:16.642 [main] INFO  - Clicked Login button
+11:44:17.003 [main] INFO  - Clicked Google Account
+11:44:17.681 [main] INFO  - Entered random email
+11:44:50.560 [main] INFO  - Setting the driver
+11:44:53.967 [main] INFO  - Clicked Login button
+11:44:54.439 [main] INFO  - Clicked Google Account
+11:44:55.264 [main] INFO  - Entered random email
+11:44:56.805 [main] INFO  - Error message printed
+11:46:18.574 [main] INFO  - Setting the driver
+11:46:22.382 [main] INFO  - Clicked Login button
+11:46:22.995 [main] INFO  - Clicked Google Account
+11:46:23.867 [main] INFO  - Entered random email
+11:46:24.508 [main] INFO  - Setting the driver
+11:46:26.998 [main] INFO  - Hover on New Bikes
+11:46:27.344 [main] INFO  - Clicked upcomming bikes
+11:46:27.994 [main] INFO  - Selected manufacturer name
+11:46:28.684 [main] INFO  - Clicked view more option
+11:46:28.816 [main] INFO  - Printed upcomming bike details
+11:46:32.794 [main] INFO  - Setting the driver
+11:46:35.199 [main] INFO  - Hover on New Cars
+11:46:36.525 [main] INFO  - Clicked upcomming cars
+11:46:37.189 [main] INFO  - Selected manufacturer name
+11:46:37.843 [main] INFO  - Clicked view more option
+11:46:38.013 [main] INFO  - Printed upcomming car details
+11:46:40.122 [main] INFO  - Setting the driver
+11:46:42.478 [main] INFO  - Hover on Used Cars
+11:46:43.889 [main] INFO  - Clicked Chennai
+11:46:46.684 [main] INFO  - Scrolled to popular model
+11:46:46.717 [main] INFO  - Printed popular car model names
+11:46:46.816 [main] INFO  - Printed all popular car model details
+11:46:46.818 [main] INFO  - Written popular car model names in excel sheet
+11:46:46.957 [main] INFO  - Written all popular car model details in excel sheet
+11:48:40.477 [main] INFO  - Setting the driver
+11:48:43.182 [main] INFO  - Hover More
+11:48:44.599 [main] INFO  - Clicked Health Insurance
+11:48:45.477 [main] INFO  - Filled Health Insurance basic details
+11:48:51.431 [main] INFO  - Printed Health Insurance brand names
+11:49:07.035 [main] INFO  - Printed Health Insurance plan
+11:49:07.361 [main] INFO  - Written Health Insurance brand name in excel sheet
+11:49:22.852 [main] INFO  - Written Health Insurance plan in excel sheet
+12:05:25.542 [main] INFO  - Setting the driver
+12:05:28.859 [main] INFO  - Clicked Login button
+12:05:29.398 [main] INFO  - Clicked Google Account
+12:05:30.250 [main] INFO  - Entered random email
+12:05:31.759 [main] INFO  - Error message printed
+12:05:34.114 [main] INFO  - Setting the driver
+12:05:36.877 [main] INFO  - Hover on New Bikes
+12:05:37.236 [main] INFO  - Clicked upcomming bikes
+12:05:38.121 [main] INFO  - Selected manufacturer name
+12:05:38.910 [main] INFO  - Clicked view more option
+12:05:39.141 [main] INFO  - Printed upcomming bike details
+12:05:42.572 [main] INFO  - Setting the driver
+12:05:45.014 [main] INFO  - Hover on New Cars
+12:05:46.289 [main] INFO  - Clicked upcomming cars
+12:05:46.847 [main] INFO  - Selected manufacturer name
+12:05:47.438 [main] INFO  - Clicked view more option
+12:05:47.636 [main] INFO  - Printed upcomming car details
+12:05:49.917 [main] INFO  - Setting the driver
+12:05:52.339 [main] INFO  - Hover on Used Cars
+12:05:53.767 [main] INFO  - Clicked Chennai
+12:05:57.114 [main] INFO  - Scrolled to popular model
+12:05:57.152 [main] INFO  - Printed popular car model names
+12:05:57.262 [main] INFO  - Printed all popular car model details
+12:05:57.264 [main] INFO  - Written popular car model names in excel sheet
+12:05:57.430 [main] INFO  - Written all popular car model details in excel sheet
+12:07:51.179 [main] INFO  - Setting the driver
+12:07:53.554 [main] INFO  - Hover More
+12:07:54.958 [main] INFO  - Clicked Health Insurance
+12:07:56.144 [main] INFO  - Filled Health Insurance basic details
+12:08:09.019 [main] INFO  - Printed Health Insurance brand names
+12:08:24.272 [main] INFO  - Printed Health Insurance plan
+12:08:24.520 [main] INFO  - Written Health Insurance brand name in excel sheet
+12:08:39.983 [main] INFO  - Written Health Insurance plan in excel sheet
